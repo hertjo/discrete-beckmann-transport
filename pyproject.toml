@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beckmann"
+version = "1.0.0"
+description = "Discrete Beckmann transport on products of simplices: exact fields, commitment, schedule rule and training code"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Johannes Herter" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+train = ["torch>=2.1"]
+
+[project.urls]
+Paper = "https://johannesherter.com/papers/coarse-to-fine-beckmann"
+
+[tool.setuptools.packages.find]
+where = ["src"]
