@@ -135,7 +135,8 @@ a GPT-2-small-sized trunk.
   `level_diagnostics.py`.
 - The exact computations are seeded and deterministic. Training is seeded, but GPU kernels are not bitwise
   deterministic, so trained numbers can differ from the paper in the last digit.
-- The final layouts of Figure 1, Figure 4 and Figure 5 in the paper were drawn with Splinx, the author's figure tool.
+- The final layouts of Figure 1, Figure 4 and Figure 5 in the paper were drawn with
+  [Splinx](https://github.com/hertjo/splinx), the author's figure tool ([docs](https://splinx-docs.vercel.app/docs)).
   The data behind them comes from the scripts in `experiments/`. The scripts in `figures/`
   plot the same data with matplotlib alone, so you do not need Splinx to reproduce anything.
 
